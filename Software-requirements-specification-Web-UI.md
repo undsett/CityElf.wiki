@@ -2,7 +2,7 @@
 Subscribe, Log In, City service admin panel, About встрочку посредине страницы.
 Посредине расположено пустое поле для ввода значения (адрес).
 Кнопка "Check location now".
-Верхняя часть 2ой страницы
+Верхняя часть 2ой страницы.
 Слева Options panel, справа Manager panel.
 Cлева Created items - название столбика со списком.
 Справа отдельно выделенная часть экрана View window.
