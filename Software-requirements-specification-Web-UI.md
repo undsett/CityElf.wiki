@@ -8,7 +8,7 @@
 
 Верхняя часть 2ой страницы.
 
-Слева **Options panel, справа **Manager panel**.
+Слева **Options panel**, справа **Manager panel**.
 
 Cлева **Created items** - название столбика со списком.
 
