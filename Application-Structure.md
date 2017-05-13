@@ -1,1 +1,1 @@
-![App Structure](https://cityelf.slack.com/messages/C534UN4A1/)
+![](https://cityelf.slack.com/messages/C534UN4A1/)
