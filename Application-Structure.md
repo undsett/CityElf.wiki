@@ -1,1 +1,1 @@
-![](https://cityelf.slack.com/files/sergii.od/F5D4CV52T/cityelf_app_structure.png)
+[App Structure](https://cityelf.slack.com/messages/C534UN4A1/)
